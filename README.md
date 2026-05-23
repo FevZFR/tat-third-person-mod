@@ -22,7 +22,7 @@ Install
 
  Usage
 
-- V — toggle between first-person and third-person
+- V - toggle between first-person and third-person
 - Key configurable in `ue4ss/Mods/ThirdPersonCamera/Scripts/config.lua`
 
 Optional add-on
